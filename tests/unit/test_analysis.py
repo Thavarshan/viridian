@@ -7,7 +7,7 @@ unbounded values, non-finite numbers, and extra tool arguments.
 import pytest
 from pydantic import ValidationError
 
-from enterprise_assistant.tools.analysis import (
+from viridian.tools.analysis import (
     AnalysisInputError,
     AnalysisRequest,
     PythonAnalysisTool,

@@ -16,34 +16,34 @@ import pytest
 from langsmith import Client
 from scripts.verify_langsmith import _verify_remote_trace
 
-from enterprise_assistant.chat.service import ChatService
-from enterprise_assistant.config.settings import Settings, get_settings
-from enterprise_assistant.domain.models import SearchResult
-from enterprise_assistant.llm.providers import (
+from viridian.chat.service import ChatService
+from viridian.config.settings import Settings, get_settings
+from viridian.domain.models import SearchResult
+from viridian.llm.providers import (
     MockModelProvider,
     OpenAIModelProvider,
     create_model_provider,
 )
-from enterprise_assistant.memory.models import ChatSession
-from enterprise_assistant.memory.sqlite import SQLiteSessionStore
-from enterprise_assistant.memory.sqlite_async import (
+from viridian.memory.models import ChatSession
+from viridian.memory.sqlite import SQLiteSessionStore
+from viridian.memory.sqlite_async import (
     AsyncSQLiteSessionStore,
 )
-from enterprise_assistant.observability.events import ActivityEvent
-from enterprise_assistant.observability.langsmith import (
+from viridian.observability.events import ActivityEvent
+from viridian.observability.langsmith import (
     create_langsmith_address,
     create_langsmith_client,
 )
-from enterprise_assistant.retrieval.hybrid import HybridRetriever
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.retrieval.interfaces import Retriever
-from enterprise_assistant.retrieval.pinecone import (
+from viridian.retrieval.hybrid import HybridRetriever
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.retrieval.interfaces import Retriever
+from viridian.retrieval.pinecone import (
     PineconeConfig,
     PineconeRetriever,
 )
-from enterprise_assistant.security.authentication import AuthenticatedUser
-from enterprise_assistant.security.authorization import Role
-from enterprise_assistant.tools.registry import ToolRegistry
+from viridian.security.authentication import AuthenticatedUser
+from viridian.security.authorization import Role
+from viridian.tools.registry import ToolRegistry
 
 
 class FailingRetriever:

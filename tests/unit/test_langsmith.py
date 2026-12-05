@@ -10,16 +10,16 @@ from uuid import uuid4
 from langsmith import AgentAddress, Client, agent_address
 from scripts.verify_langsmith import _http_status, _run_verification
 
-from enterprise_assistant.chat import service as chat_service_module
-from enterprise_assistant.chat.service import ChatService
-from enterprise_assistant.config.settings import Settings
-from enterprise_assistant.memory.interfaces import SessionStore
-from enterprise_assistant.memory.models import ChatMessage
-from enterprise_assistant.observability import langsmith
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.security.authentication import AuthenticatedUser
-from enterprise_assistant.security.authorization import Role
-from enterprise_assistant.tools.registry import ToolRegistry
+from viridian.chat import service as chat_service_module
+from viridian.chat.service import ChatService
+from viridian.config.settings import Settings
+from viridian.memory.interfaces import SessionStore
+from viridian.memory.models import ChatMessage
+from viridian.observability import langsmith
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.security.authentication import AuthenticatedUser
+from viridian.security.authorization import Role
+from viridian.tools.registry import ToolRegistry
 
 
 def _settings(**overrides: Any) -> Settings:

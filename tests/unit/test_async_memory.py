@@ -12,16 +12,16 @@ from uuid import uuid4
 
 import pytest
 
-from enterprise_assistant.chat.service import ChatService
-from enterprise_assistant.memory.models import ChatMessage
-from enterprise_assistant.memory.sqlite import SQLiteSessionStore
-from enterprise_assistant.memory.sqlite_async import (
+from viridian.chat.service import ChatService
+from viridian.memory.models import ChatMessage
+from viridian.memory.sqlite import SQLiteSessionStore
+from viridian.memory.sqlite_async import (
     AsyncSQLiteSessionStore,
 )
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.security.authentication import AuthenticatedUser
-from enterprise_assistant.security.authorization import Role
-from enterprise_assistant.tools.registry import ToolRegistry
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.security.authentication import AuthenticatedUser
+from viridian.security.authorization import Role
+from viridian.tools.registry import ToolRegistry
 
 
 class BlockingSessionStore:

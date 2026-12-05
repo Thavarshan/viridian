@@ -6,13 +6,13 @@ bucket state using a deterministic clock instead of wall-clock sleeps.
 
 import pytest
 
-from enterprise_assistant.security.authorization import Role
-from enterprise_assistant.security.guardrails import PromptInjectionGuardrail
-from enterprise_assistant.security.rate_limiting import (
+from viridian.security.authorization import Role
+from viridian.security.guardrails import PromptInjectionGuardrail
+from viridian.security.rate_limiting import (
     RateLimitExceeded,
     TokenBucketRateLimiter,
 )
-from enterprise_assistant.tools.registry import (
+from viridian.tools.registry import (
     ToolAuthorizationError,
     ToolRegistry,
 )

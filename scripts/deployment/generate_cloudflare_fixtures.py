@@ -9,11 +9,11 @@ from typing import Any
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 SOURCE = (
-    REPOSITORY_ROOT / "src/enterprise_assistant/retrieval/data/documents.json"
+    REPOSITORY_ROOT / "src/viridian/retrieval/data/documents.json"
 )
 DESTINATION = (
     REPOSITORY_ROOT
-    / "src/enterprise_assistant/retrieval/cloudflare_fixtures.py"
+    / "src/viridian/retrieval/cloudflare_fixtures.py"
 )
 
 

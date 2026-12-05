@@ -15,8 +15,8 @@ from uuid import UUID
 
 from langsmith import Client, agent_address, traceable, tracing_context, uuid7
 
-from enterprise_assistant.config.settings import Settings, get_settings
-from enterprise_assistant.observability.langsmith import (
+from viridian.config.settings import Settings, get_settings
+from viridian.observability.langsmith import (
     create_langsmith_client,
     report_trace_error,
 )

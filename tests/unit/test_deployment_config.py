@@ -20,9 +20,9 @@ from scripts.deployment.validate_d1_migrations import (
     find_destructive_migrations,
 )
 
-from enterprise_assistant.config.settings import Settings
-from enterprise_assistant.memory.d1 import D1SessionStore
-from enterprise_assistant.memory.factory import create_session_store
+from viridian.config.settings import Settings
+from viridian.memory.d1 import D1SessionStore
+from viridian.memory.factory import create_session_store
 
 
 def test_api_base_url_reads_environment_before_streamlit_secrets() -> None:

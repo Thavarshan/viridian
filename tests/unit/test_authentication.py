@@ -11,13 +11,13 @@ import jwt
 import pytest
 from fastapi.testclient import TestClient
 
-from enterprise_assistant.api.application import create_app
-from enterprise_assistant.config.settings import Settings
-from enterprise_assistant.security.authentication import (
+from viridian.api.application import create_app
+from viridian.config.settings import Settings
+from viridian.security.authentication import (
     AuthService,
     InvalidCredentialsError,
 )
-from enterprise_assistant.security.authorization import Role
+from viridian.security.authorization import Role
 
 USERS = {
     "analyst": {"password": "analyst-password", "role": "analyst"},

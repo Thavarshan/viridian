@@ -45,7 +45,7 @@ dev = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/enterprise_assistant", "apps"]
+packages = ["src/viridian", "apps"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -75,3 +75,12 @@ strict = true
 warn_unreachable = true
 plugins = ["pydantic.mypy"]
 exclude = [".venv", "build", "dist"]
+
+[[tool.mypy.overrides]]
+module = ["workers", "workers.*"]
+follow_imports = "skip"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["pyodide", "pyodide.*"]
+ignore_missing_imports = true

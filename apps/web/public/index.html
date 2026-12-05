@@ -4,11 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#101914" />
-    <meta
-      name="description"
-      content="Viridian is an explainable enterprise knowledge assistant."
-    />
-    <title>Viridian — Enterprise knowledge assistant</title>
+    <meta name="description" content="Viridian is an explainable viridian." />
+    <title>Viridian — Viridian</title>
     <link rel="stylesheet" href="/styles.css" />
     <script src="/app.js" defer></script>
   </head>
@@ -74,9 +71,20 @@
                 <div class="eyebrow">Your workspace</div>
                 <h2>Conversations</h2>
               </div>
-              <button id="new-session-button" class="icon-button" aria-label="New conversation" title="New conversation">+</button>
+              <button
+                id="new-session-button"
+                class="icon-button"
+                aria-label="New conversation"
+                title="New conversation"
+              >
+                +
+              </button>
             </div>
-            <div id="session-list" class="session-list" aria-label="Conversation sessions"></div>
+            <div
+              id="session-list"
+              class="session-list"
+              aria-label="Conversation sessions"
+            ></div>
             <div class="account-card">
               <span id="account-avatar" class="avatar">V</span>
               <div class="account-copy">
@@ -99,7 +107,7 @@
               <div class="orb-ring orb-ring-two"></div>
               <span>V</span>
             </div>
-            <div class="eyebrow">Enterprise knowledge assistant</div>
+            <div class="eyebrow">Viridian</div>
             <h2>Find the signal<br /><em>in the noise.</em></h2>
             <p class="welcome-copy">
               Ask questions about incidents, runbooks, and policies. Viridian
@@ -108,18 +116,29 @@
             <div class="feature-row">
               <div class="feature-card">
                 <span class="feature-icon">⌕</span>
-                <div><strong>Grounded search</strong><span>Answers linked to source material</span></div>
+                <div>
+                  <strong>Grounded search</strong
+                  ><span>Answers linked to source material</span>
+                </div>
               </div>
               <div class="feature-card">
                 <span class="feature-icon">◎</span>
-                <div><strong>Visible activity</strong><span>Follow each step of the workflow</span></div>
+                <div>
+                  <strong>Visible activity</strong
+                  ><span>Follow each step of the workflow</span>
+                </div>
               </div>
               <div class="feature-card">
                 <span class="feature-icon">◌</span>
-                <div><strong>Role aware</strong><span>Access controls stay server side</span></div>
+                <div>
+                  <strong>Role aware</strong
+                  ><span>Access controls stay server side</span>
+                </div>
               </div>
             </div>
-            <p class="sign-in-nudge">Sign in from the left to start a conversation.</p>
+            <p class="sign-in-nudge">
+              Sign in from the left to start a conversation.
+            </p>
           </div>
 
           <div id="conversation-panel" class="conversation-panel" hidden>
@@ -135,10 +154,15 @@
               <aside class="activity-panel">
                 <div class="activity-title">
                   <span class="activity-pulse" aria-hidden="true"></span>
-                  <div><strong>Agent activity</strong><span>Transparent workflow</span></div>
+                  <div>
+                    <strong>Agent activity</strong
+                    ><span>Transparent workflow</span>
+                  </div>
                 </div>
                 <div id="activity-list" class="activity-list">
-                  <p class="activity-empty">Activity appears here as Viridian works.</p>
+                  <p class="activity-empty">
+                    Activity appears here as Viridian works.
+                  </p>
                 </div>
                 <div class="release-card">
                   <span>Release</span>
@@ -155,8 +179,17 @@
                 placeholder="Ask about a payment incident, runbook, or policy…"
                 required
               ></textarea>
-              <button class="send-button" type="submit" aria-label="Send message" title="Send message">↑</button>
-              <p class="prompt-hint">Enter to send · Shift + Enter for a new line</p>
+              <button
+                class="send-button"
+                type="submit"
+                aria-label="Send message"
+                title="Send message"
+              >
+                ↑
+              </button>
+              <p class="prompt-hint">
+                Enter to send · Shift + Enter for a new line
+              </p>
             </form>
           </div>
           <div id="global-error" class="global-error" role="alert" hidden></div>

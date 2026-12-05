@@ -9,16 +9,16 @@ from datetime import date
 import pytest
 from pydantic import ValidationError
 
-from enterprise_assistant.agents.graph import (
+from viridian.agents.graph import (
     render_incident_analysis,
     validate_citations,
 )
-from enterprise_assistant.domain.models import (
+from viridian.domain.models import (
     DocumentChunk,
     DocumentMetadata,
     SearchResult,
 )
-from enterprise_assistant.tools.incident_analysis import (
+from viridian.tools.incident_analysis import (
     IncidentAnalysisTool,
     IncidentEvidence,
     evidence_from_results,

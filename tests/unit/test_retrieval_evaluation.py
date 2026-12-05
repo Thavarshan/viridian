@@ -10,7 +10,7 @@ from scripts.evaluate_retrieval import (
     score_rankings,
 )
 
-from enterprise_assistant.domain.models import (
+from viridian.domain.models import (
     DocumentChunk,
     DocumentMetadata,
     SearchResult,

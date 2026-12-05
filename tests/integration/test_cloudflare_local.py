@@ -19,8 +19,8 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 
-from enterprise_assistant.api.application import create_app
-from enterprise_assistant.config.settings import Settings
+from viridian.api.application import create_app
+from viridian.config.settings import Settings
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 WORKER_ROOT = REPOSITORY_ROOT / "infra/cloudflare/d1-gateway"

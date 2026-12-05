@@ -8,13 +8,13 @@ import os
 
 import pytest
 
-from enterprise_assistant.config.settings import get_settings
-from enterprise_assistant.domain.models import (
+from viridian.config.settings import get_settings
+from viridian.domain.models import (
     DocumentChunk,
     DocumentMetadata,
     SearchResult,
 )
-from enterprise_assistant.llm.providers import OpenAIModelProvider
+from viridian.llm.providers import OpenAIModelProvider
 
 
 @pytest.mark.integration

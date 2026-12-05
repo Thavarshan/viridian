@@ -15,16 +15,16 @@ from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from enterprise_assistant.config.settings import get_settings
-from enterprise_assistant.domain.models import SearchResult
-from enterprise_assistant.retrieval.hybrid import HybridRetriever
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.retrieval.pinecone import (
+from viridian.config.settings import get_settings
+from viridian.domain.models import SearchResult
+from viridian.retrieval.hybrid import HybridRetriever
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.retrieval.pinecone import (
     PineconeConfig,
     PineconeRetriever,
 )
-from enterprise_assistant.security.authorization import Role
-from enterprise_assistant.tools.knowledge import allowed_access_levels
+from viridian.security.authorization import Role
+from viridian.tools.knowledge import allowed_access_levels
 
 
 class EvaluationCase(BaseModel):

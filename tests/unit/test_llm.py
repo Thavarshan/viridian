@@ -12,31 +12,31 @@ from unittest.mock import AsyncMock
 
 import pytest
 
-from enterprise_assistant.agents.graph import (
+from viridian.agents.graph import (
     build_graph,
     render_grounded_answer,
 )
-from enterprise_assistant.agents.state import AgentState
-from enterprise_assistant.domain.models import (
+from viridian.agents.state import AgentState
+from viridian.domain.models import (
     DocumentChunk,
     DocumentMetadata,
     SearchResult,
 )
-from enterprise_assistant.llm.contracts import (
+from viridian.llm.contracts import (
     CitationIdentity,
     GroundedAnswer,
     GroundedClaim,
     ModelProvider,
     SupervisorDecision,
 )
-from enterprise_assistant.llm.providers import (
+from viridian.llm.providers import (
     LLMProviderError,
     MockModelProvider,
     OpenAIModelProvider,
 )
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.security.authorization import Role
-from enterprise_assistant.tools.registry import ToolRegistry
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.security.authorization import Role
+from viridian.tools.registry import ToolRegistry
 
 
 def _sample_result() -> SearchResult:

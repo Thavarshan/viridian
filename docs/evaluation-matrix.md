@@ -3,18 +3,18 @@
 The authoritative assignment provides these evaluation weights. They total
 100%.
 
-| Evaluation area | Weight | Status |
-|---|---:|---|
-| Agent Architecture | 20% | Verified |
-| RAG Design | 15% | Verified |
-| LangGraph Usage | 15% | Verified |
-| RLM Implementation | 10% | Verified |
-| Security & Guardrails | 10% | Partial |
-| Observability | 10% | Verified |
-| Async Engineering | 5% | Partial |
-| RBAC | 5% | Verified for active tools |
-| Code Quality | 5% | Local checks passed |
-| Documentation | 5% | Synchronized |
+| Evaluation area       | Weight | Status                    |
+| --------------------- | -----: | ------------------------- |
+| Agent Architecture    |    20% | Verified                  |
+| RAG Design            |    15% | Verified                  |
+| LangGraph Usage       |    15% | Verified                  |
+| RLM Implementation    |    10% | Verified                  |
+| Security & Guardrails |    10% | Partial                   |
+| Observability         |    10% | Verified                  |
+| Async Engineering     |     5% | Partial                   |
+| RBAC                  |     5% | Verified for active tools |
+| Code Quality          |     5% | Local checks passed       |
+| Documentation         |     5% | Synchronized              |
 
 ## Evidence and limits
 
@@ -45,8 +45,8 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### Live OpenAI workflows
 
-- **Implementation:** `src/enterprise_assistant/llm/providers.py` and
-  `src/enterprise_assistant/agents/graph.py`.
+- **Implementation:** `src/viridian/llm/providers.py` and
+  `src/viridian/agents/graph.py`.
 - **Tests:** `tests/unit/test_llm.py` and
   `tests/integration/test_live_workflows.py`.
 - **Method/result:** Real OpenAI requests routed Retrieval, Research, and
@@ -55,7 +55,7 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### Pinecone retrieval and evaluation
 
-- **Implementation:** `src/enterprise_assistant/retrieval/` and
+- **Implementation:** `src/viridian/retrieval/` and
   `scripts/ingest_pinecone.py`, `scripts/evaluate_retrieval.py`.
 - **Tests:** `tests/unit/test_pinecone.py`,
   `tests/unit/test_retrieval_evaluation.py`, and the live workflow suite.
@@ -67,7 +67,7 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### Recursive Research and incident analysis
 
-- **Implementation:** `src/enterprise_assistant/rlm/`,
+- **Implementation:** `src/viridian/rlm/`,
   `tools/incident_analysis.py`, and `agents/graph.py`.
 - **Tests:** `tests/unit/test_rlm.py`, `tests/unit/test_graph.py`,
   `tests/unit/test_incident_analysis.py`, and
@@ -78,7 +78,7 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### Authorization and source integrity
 
-- **Implementation:** `src/enterprise_assistant/security/`,
+- **Implementation:** `src/viridian/security/`,
   `tools/registry.py`, `tools/knowledge.py`, and `agents/graph.py`.
 - **Tests:** `tests/unit/test_security.py`, `test_pinecone.py`,
   `test_retrieval.py`, `test_graph.py`, and API integration tests.
@@ -88,7 +88,7 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### Prompt, input, and tool defenses
 
-- **Implementation:** `src/enterprise_assistant/security/guardrails.py`,
+- **Implementation:** `src/viridian/security/guardrails.py`,
   `llm/providers.py`, Pydantic contracts, and tool handlers.
 - **Tests:** `tests/unit/test_security.py`, `test_llm.py`,
   `tests/integration/test_api.py`, `tests/unit/test_analysis.py`, and
@@ -99,7 +99,7 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### LangSmith observability
 
-- **Implementation:** `src/enterprise_assistant/observability/langsmith.py`,
+- **Implementation:** `src/viridian/observability/langsmith.py`,
   `chat/service.py`, `llm/providers.py`, and `scripts/verify_langsmith.py`.
 - **Tests:** `tests/unit/test_langsmith.py` and the live workflow suite.
 - **Method/result:** Seven remote trace trees confirmed the agent,
@@ -109,7 +109,7 @@ The authoritative assignment provides these evaluation weights. They total
 
 ### Memory, activity stream, and async reliability
 
-- **Implementation:** `src/enterprise_assistant/memory/`, `chat/service.py`,
+- **Implementation:** `src/viridian/memory/`, `chat/service.py`,
   API routes, `agents/graph.py`, and `apps/ui/`.
 - **Tests:** `tests/unit/test_async_memory.py`,
   `tests/integration/test_api.py`, and
@@ -141,11 +141,11 @@ The authoritative assignment provides these evaluation weights. They total
 
 The opt-in four-query Pinecone evaluation on 2026-11-15 returned:
 
-| Mode | Recall@5 | MRR | Attribution | Leakage | Empty accuracy |
-|---|---:|---:|---:|---:|---:|
-| Dense | 1.00 | 1.00 | 1.00 | 0.00 | 1.00 |
-| BM25 | 1.00 | 0.67 | 1.00 | 0.00 | 1.00 |
-| Hybrid RRF | 1.00 | 1.00 | 1.00 | 0.00 | 1.00 |
+| Mode       | Recall@5 |  MRR | Attribution | Leakage | Empty accuracy |
+| ---------- | -------: | ---: | ----------: | ------: | -------------: |
+| Dense      |     1.00 | 1.00 |        1.00 |    0.00 |           1.00 |
+| BM25       |     1.00 | 0.67 |        1.00 |    0.00 |           1.00 |
+| Hybrid RRF |     1.00 | 1.00 |        1.00 |    0.00 |           1.00 |
 
 The cases are few and synthetic. These scores verify the evaluator and
 current fixture behavior; do not interpret them as production quality.

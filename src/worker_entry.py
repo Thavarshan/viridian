@@ -5,9 +5,9 @@ Wrangler bindings are copied into the environment before app construction.
 
 import os
 
-from workers import asgi, env  # type: ignore[attr-defined]
+from workers import asgi, env
 
-from enterprise_assistant.api.application import create_app
+from viridian.api.application import create_app
 
 _RUNTIME_SETTINGS = (
     "APP_ENV",

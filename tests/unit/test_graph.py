@@ -10,11 +10,11 @@ from pathlib import Path
 
 import pytest
 
-from enterprise_assistant.agents.graph import build_graph
-from enterprise_assistant.agents.state import AgentState
-from enterprise_assistant.domain.models import SearchResult
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.tools.registry import ToolRegistry
+from viridian.agents.graph import build_graph
+from viridian.agents.state import AgentState
+from viridian.domain.models import SearchResult
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.tools.registry import ToolRegistry
 
 
 class _CountingRetriever(InMemoryRetriever):

@@ -6,7 +6,7 @@ The mock responses exercise remote validation without cloud resources.
 import httpx
 import pytest
 
-from enterprise_assistant.memory.d1 import (
+from viridian.memory.d1 import (
     D1SessionStore,
     SessionStoreUnavailable,
 )

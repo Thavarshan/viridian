@@ -11,8 +11,8 @@ from collections.abc import Iterator
 import pytest
 from fastapi.testclient import TestClient
 
-from enterprise_assistant.api.application import create_app
-from enterprise_assistant.config.settings import Settings
+from viridian.api.application import create_app
+from viridian.config.settings import Settings
 
 TEST_USERS = {
     "viewer": {"password": "viewer-test-password", "role": "viewer"},

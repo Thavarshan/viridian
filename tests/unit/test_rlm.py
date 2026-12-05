@@ -10,14 +10,14 @@ from pathlib import Path
 
 import pytest
 
-from enterprise_assistant.domain.models import SearchResult
-from enterprise_assistant.llm.providers import MockModelProvider
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.rlm.contracts import (
+from viridian.domain.models import SearchResult
+from viridian.llm.providers import MockModelProvider
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.rlm.contracts import (
     ExecutionBudget,
     TaskDecomposition,
 )
-from enterprise_assistant.rlm.executor import BoundedResearchExecutor
+from viridian.rlm.executor import BoundedResearchExecutor
 
 
 @pytest.mark.asyncio

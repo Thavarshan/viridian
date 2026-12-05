@@ -12,9 +12,9 @@ from unittest.mock import Mock
 
 import pytest
 
-from enterprise_assistant.retrieval.bm25 import BM25Retriever
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.retrieval.pinecone import (
+from viridian.retrieval.bm25 import BM25Retriever
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.retrieval.pinecone import (
     PineconeConfig,
     PineconeRetriever,
 )

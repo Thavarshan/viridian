@@ -10,10 +10,10 @@ from pathlib import Path
 
 import pytest
 
-from enterprise_assistant.config.settings import get_settings
-from enterprise_assistant.retrieval.hybrid import HybridRetriever
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
-from enterprise_assistant.retrieval.pinecone import (
+from viridian.config.settings import get_settings
+from viridian.retrieval.hybrid import HybridRetriever
+from viridian.retrieval.in_memory import InMemoryRetriever
+from viridian.retrieval.pinecone import (
     PineconeConfig,
     PineconeRetriever,
 )

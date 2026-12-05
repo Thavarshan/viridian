@@ -10,10 +10,10 @@ from datetime import date
 
 from fastapi.testclient import TestClient
 
-from enterprise_assistant.api.application import create_app
-from enterprise_assistant.config.settings import Settings
-from enterprise_assistant.domain.models import SearchResult
-from enterprise_assistant.retrieval.interfaces import Retriever
+from viridian.api.application import create_app
+from viridian.config.settings import Settings
+from viridian.domain.models import SearchResult
+from viridian.retrieval.interfaces import Retriever
 
 
 class FailingRetriever:

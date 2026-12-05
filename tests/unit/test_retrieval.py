@@ -9,16 +9,16 @@ from pathlib import Path
 
 import pytest
 
-from enterprise_assistant.agents.graph import validate_citations
-from enterprise_assistant.domain.models import (
+from viridian.agents.graph import validate_citations
+from viridian.domain.models import (
     DocumentChunk,
     DocumentMetadata,
     SearchResult,
     SourceCitation,
 )
-from enterprise_assistant.retrieval.filters import filters_for_question
-from enterprise_assistant.retrieval.hybrid import reciprocal_rank_fusion
-from enterprise_assistant.retrieval.in_memory import InMemoryRetriever
+from viridian.retrieval.filters import filters_for_question
+from viridian.retrieval.hybrid import reciprocal_rank_fusion
+from viridian.retrieval.in_memory import InMemoryRetriever
 
 
 @pytest.mark.asyncio

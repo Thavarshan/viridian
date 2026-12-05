@@ -1,6 +1,6 @@
 # 🌿 Viridian
 
-Viridian is an explainable enterprise knowledge assistant. The hosted
+Viridian is an explainable viridian. The hosted
 platform uses Streamlit Cloud for the UI, Vercel for the FastAPI backend,
 and Cloudflare D1 for session storage through an authenticated gateway.
 
@@ -11,11 +11,11 @@ health endpoint is
 [viridian-api.vercel.app/health](https://viridian-api.vercel.app/health).
 The public demo accounts use synthetic data; do not reuse their passwords.
 
-| Account | Password |
-|---|---|
-| Viewer (`viewer`) | `viewer-demo-2026` |
-| Analyst (`analyst`) | `analyst-demo-2026` |
-| Administrator (`admin`) | `admin-demo-2026` |
+| Account                 | Password            |
+| ----------------------- | ------------------- |
+| Viewer (`viewer`)       | `viewer-demo-2026`  |
+| Analyst (`analyst`)     | `analyst-demo-2026` |
+| Administrator (`admin`) | `admin-demo-2026`   |
 
 Streamlit Cloud deploys UI changes from its configured Git branch. GitHub
 Actions gates the D1 gateway and Vercel API deployments on `ci-gate`.
