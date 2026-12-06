@@ -15,6 +15,22 @@ router = APIRouter(tags=["health"])
 _RELEASE_SHA_PATTERN = re.compile(r"^[0-9a-f]{40}$")
 
 
+@router.get("/")
+async def health_routes() -> dict[str, dict[str, str]]:
+    """List the available health and service-information endpoints."""
+    return {
+        "health": {"path": "/health", "description": "Liveness status"},
+        "readiness": {
+            "path": "/ready",
+            "description": "Session-store readiness status",
+        },
+        "version": {
+            "path": "/version",
+            "description": "Release and provider information",
+        },
+    }
+
+
 @router.get("/health")
 async def health() -> dict[str, str]:
     """Report process liveness without checking downstream services.
