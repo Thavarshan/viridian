@@ -147,7 +147,7 @@ def test_cloudflare_python_worker_adapter_keeps_viridian_mock_profile() -> None:
     assert "/api/*" in config["assets"]["run_worker_first"]
     assert "from workers import asgi, env" in entrypoint
     assert "Default = asgi.entrypoint(app)" in entrypoint
-    assert "git" not in vercel
+    assert vercel["git"]["deploymentEnabled"] is False
 
 
 def test_ci_gate_fails_for_failed_cancelled_or_skipped_jobs() -> None:
