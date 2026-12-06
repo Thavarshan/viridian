@@ -17,7 +17,11 @@ _RELEASE_SHA_PATTERN = re.compile(r"^[0-9a-f]{40}$")
 
 @router.get("/")
 async def health_routes() -> dict[str, dict[str, str]]:
-    """List the available health and service-information endpoints."""
+    """List the available health and service-information endpoints.
+
+    Returns:
+        Paths and descriptions for the health-related endpoints.
+    """
     return {
         "health": {"path": "/health", "description": "Liveness status"},
         "readiness": {
